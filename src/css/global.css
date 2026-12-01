@@ -88,6 +88,17 @@ body {
   background-color: var(--color-primary-hover);
 }
 
+.btn--outline{
+  background-color: transparent;
+  border: 0.1rem solid var(--color-primary);
+  color: var(--color-text-main);
+}
+
+.btn--outline:hover{
+  background-color: var(--color-primary);
+  color: var(--color-text-main);
+}
+
 .hero{
   padding: 8rem 0;
   min-height: calc(100vh - 7rem);
@@ -127,6 +138,4 @@ body {
   height: 40rem;
 }
 
-.menu-section{
-  
-}
+
