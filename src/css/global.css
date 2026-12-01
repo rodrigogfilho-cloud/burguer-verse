@@ -184,6 +184,17 @@ body {
 
 /* CARD BEM */
 
+.card{
+  background-color: var(--color-bg-card);
+  border-radius: var(--radius-md);
+  border: 0.1rem solid var(--color-border);
+  padding: 2.4rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform var(--transition-normal), background-color var(--transition-normal);
+}
+
 
 
 
